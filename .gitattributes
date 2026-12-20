@@ -1,0 +1,17 @@
+* text=auto
+*.py text eol=lf
+*.md text eol=lf
+*.html text eol=lf
+*.jpg -text
+*.png -text
+*.blend filter=lfs diff=lfs merge=lfs -text
+*.zip filter=lfs diff=lfs merge=lfs -text
+Aemeath_01_Lakeside.png filter=lfs diff=lfs merge=lfs -text
+Aemeath_02_Portrait.png filter=lfs diff=lfs merge=lfs -text
+Aemeath_03_Last_Light.png filter=lfs diff=lfs merge=lfs -text
+W124_300E_II_4K.png filter=lfs diff=lfs merge=lfs -text
+W124_Alpine_Road_4K.png filter=lfs diff=lfs merge=lfs -text
+W124_Photos/Original/01_Lakeside.png filter=lfs diff=lfs merge=lfs -text
+W124_Photos/Original/02_Portrait.png filter=lfs diff=lfs merge=lfs -text
+W124_Photos/Original/03_Last_Light.png filter=lfs diff=lfs merge=lfs -text
+W124_Photos/W124_Alpine_Road_4K.png filter=lfs diff=lfs merge=lfs -text

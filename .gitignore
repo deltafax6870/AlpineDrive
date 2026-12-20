@@ -1,0 +1,17 @@
+*.blend[0-9]*
+*.blend@
+__pycache__/
+*.py[cod]
+.ruff_cache/
+.pytest_cache/
+.DS_Store
+Thumbs.db
+.env
+.env.*
+*.key
+*.pem
+*.log
+*.tmp
+*.local.*
+*.swp
+*.autosave
